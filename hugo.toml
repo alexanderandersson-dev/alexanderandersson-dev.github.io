@@ -1,0 +1,23 @@
+baseURL = "https://alexanderandersson.dev/"
+locale = "sv-SE"
+defaultContentLanguage = "sv"
+title = "Alexander Andersson"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+
+[params.homeInfoParams]
+  Title = "Hej, jag är Alexander"
+  Content = "IT-säkerhetsstudent på Teknikhögskolan i Karlstad. Här dokumenterar jag labbar, projekt och det jag lär mig."
+
+[[menu.main]]
+  name = "Inlägg"
+  url = "/posts/"
+  weight = 1
+[[menu.main]]
+  name = "Om mig"
+  url = "/om/"
+  weight = 2
