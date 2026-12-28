@@ -8,10 +8,30 @@ theme = "PaperMod"
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowPostNavLinks = true
+  ShowToc = true
 
-[params.homeInfoParams]
-  Title = "Hej, jag är Alexander"
-  Content = "IT-säkerhetsstudent på Teknikhögskolan i Karlstad. Här dokumenterar jag labbar, projekt och det jag lär mig."
+[params.profileMode]
+  enabled = true
+  title = "Alexander Andersson"
+  subtitle = "Blivande IT-säkerhetsspecialist. Här dokumenterar jag labbar, projekt och vägen från butiksgolvet till IT-säkerhet."
+  imageUrl = "/images/profil.jpg"
+  imageWidth = 160
+  imageHeight = 160
+  imageTitle = "Alexander Andersson"
+
+  [[params.profileMode.buttons]]
+    name = "Inlägg"
+    url = "/posts/"
+  [[params.profileMode.buttons]]
+    name = "Om mig"
+    url = "/om/"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/alexanderandersson-dev"
+[[params.socialIcons]]
+  name = "linkedin"
+  url = "https://www.linkedin.com/in/alexander-andersson-616847156/"
 
 [[menu.main]]
   name = "Inlägg"
